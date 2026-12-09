@@ -2,7 +2,7 @@
 
 **Type:** MCP bundle (free, MIT)
 **Status:** live
-**Last Updated:** 2026-10-27
+**Last Updated:** 2026-12-09
 
 ## Purpose
 One MCP server for a homelab's proxy (Nginx Proxy Manager), containers (Docker or Portainer) and DNS (Cloudflare). `expose_service` starts a container check, adds the proxy host and creates the DNS record in one approved plan.
@@ -13,7 +13,7 @@ One MCP server for a homelab's proxy (Nginx Proxy Manager), containers (Docker o
 - Tests: mocked HTTP for NPM and Cloudflare, fake Docker client, elicitation test, empty-environment stdio start.
 - Branch: agent/task-147293 (checked out, working tree clean as of last commit).
 
-## Assessment — 2026-11-01
+## Assessment — 2026-12-09
 
 ### Errors & Risks
 [LOW] On branch agent/task-147293 (likely a feature branch; not released). [LOW] No security issues in dependencies (click 8.4.1, pydantic 2.15.0, requests 2.34.2 all current). [LOW] GitHub Actions pinned to commit SHAs (Dependabot keeps current).
@@ -35,7 +35,11 @@ MCP server performance depends on Docker daemon and upstream proxies (NPM, Cloud
 ### Verdict
 **Grade: A-** — MCP server production-ready. No secrets, current dependencies, approval flows in place. GitHub Actions pinned. Feature branch (agent/task-147293) needs merge/clarification. Recommend resolving branch state before next release.
 
+_Nothing changed since 2026-11-01; carried forward unchanged by the script._
+
 **Last Updated:** 2026-11-01
+
+---
 
 ## Next Steps
 1. Clarify branch purpose: merge agent/task-147293 to main if tested, or create issue if stalled
