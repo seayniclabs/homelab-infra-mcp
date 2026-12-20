@@ -1,5 +1,7 @@
 # Homelab
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-seayniclabs-homelab-infra-mcp-987ce67d/badge.svg)](https://www.tensorblock.co/mcp/servers/github-seayniclabs-homelab-infra-mcp-987ce67d)
+
 <!-- mcp-name: io.github.seayniclabs/homelab-infra-mcp -->
 
 **Made by [Seaynic Labs](https://seayniclabs.com).** Need tools like this built around your own systems? [We do that](https://seayniclabs.com/#business).
